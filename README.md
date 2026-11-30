@@ -23,7 +23,7 @@
 ### Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true&langs_count=7" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LoafyHehe&layout=compact&theme=github_dark&hide_border=true&langs_count=7" />
 </p>
 
 ### Find Me Elsewhere
