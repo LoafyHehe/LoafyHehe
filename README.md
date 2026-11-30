@@ -20,9 +20,7 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
 </p>
 
-### Most Used Languages
-
-<p align="center">
+<p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LoafyHehe&layout=compact&theme=github_dark&hide_border=true&langs_count=7" />
 </p>
 
