@@ -21,7 +21,7 @@
 </p>
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LoafyHehe&layout=compact&theme=github_dark&hide_border=true&langs_count=7" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=LoafyHehe&layout=donut&theme=react" />
 </p>
 
 ### Find Me Elsewhere
