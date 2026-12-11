@@ -8,9 +8,11 @@
 - 🎂 I'm 14 years old.
 - 💻 I enjoy coding, creating projects, and learning new things.
 
+---
+
 ### Languages I Use
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=lua&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
@@ -23,17 +25,19 @@
   <img src="https://img.shields.io/badge/HLSL-0078D4?style=flat-square&logo=directx&logoColor=white" />
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs?username=LoafyHehe&layout=donut&theme=react" />
 </p>
 
+---
+
 ### My current project:
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=LoafyHehe&repo=LoafyHehe%2FBetterFusion&show_owner=true&disable_animations=false&theme=react)](https://github.com/LoafyHehe/BetterFusion)
+---
 
 ### Find Me Elsewhere
 
-<p>
+<p align="center">
   <a href="https://www.youtube.com/@Avellumg">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
