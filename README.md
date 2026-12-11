@@ -12,7 +12,7 @@
 
 ### Languages I Use
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Luau-00A2FF?style=flat-square&logo=lua&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-68217A?style=flat-square&logo=csharp&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
@@ -25,7 +25,7 @@
   <img src="https://img.shields.io/badge/HLSL-0078D4?style=flat-square&logo=directx&logoColor=white" />
 </p>
 
-<p align="center">
+<p align="left">
   <img src="https://github-stats-extended.vercel.app/api/top-langs?username=LoafyHehe&layout=donut&theme=react" />
 </p>
 
