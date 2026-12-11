@@ -24,6 +24,7 @@
   <img src="https://github-stats-extended.vercel.app/api/top-langs?username=LoafyHehe&layout=donut&theme=react" />
 </p>
 
+### My current project:
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=LoafyHehe&repo=LoafyHehe%2FBetterFusion&show_owner=true&disable_animations=false&theme=react)](https://github.com/LoafyHehe/BetterFusion)
 
 ### Find Me Elsewhere
