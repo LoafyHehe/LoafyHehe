@@ -32,8 +32,7 @@
 ---
 
 ### My current project:
-[Github Stats](https://github-stats-extended.vercel.app/api/pin?username=LoafyHehe&repo=LoafyHehe%2FBetterFusion&show_owner=true&disable_animations=false&theme=react)
-
+[![GitHub Stats]\([https://github-stats-extended.vercel.app/api/pin?username=LoafyHehe&repo=LoafyHehe%2FBetterFusion&show_owner=true&disable_animations=false&theme=react)\]
 ---
 
 ### Find Me Elsewhere
