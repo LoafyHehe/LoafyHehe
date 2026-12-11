@@ -18,6 +18,9 @@
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/ShaderLab-8A2BE2?style=flat-square&logo=unity&logoColor=white" />
+  <img src="https://img.shields.io/badge/HLSL-0078D4?style=flat-square&logo=directx&logoColor=white" />
 </p>
 
 <p align="left">
@@ -25,6 +28,7 @@
 </p>
 
 ### My current project:
+
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/pin?username=LoafyHehe&repo=LoafyHehe%2FBetterFusion&show_owner=true&disable_animations=false&theme=react)](https://github.com/LoafyHehe/BetterFusion)
 
 ### Find Me Elsewhere
